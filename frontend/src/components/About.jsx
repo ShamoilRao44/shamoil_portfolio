@@ -1,5 +1,5 @@
 import React from 'react';
-import { MapPin, Award } from 'lucide-react';
+import { MapPin, Award, Download } from 'lucide-react';
 import { personalInfo } from '../mockData';
 import './About.css';
 

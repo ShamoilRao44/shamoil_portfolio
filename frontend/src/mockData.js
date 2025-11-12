@@ -13,7 +13,8 @@ export const personalInfo = {
     github: "https://github.com/ShamoilRao44",
     email: "mailto:53srao786@gmail.com"
   },
-  imageUrl: "/placeholder-profile.jpg" // Placeholder for personal photo
+  imageUrl: "/placeholder-profile.jpg", // Placeholder for personal photo
+  resumeUrl: "/resume.pdf" // Placeholder for resume PDF - Add your resume as /public/resume.pdf
 };
 
 export const skills = [

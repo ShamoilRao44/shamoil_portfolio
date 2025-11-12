@@ -55,6 +55,11 @@ const About = () => {
                 <p>Technologies Mastered</p>
               </div>
             </div>
+
+            <a href={personalInfo.resumeUrl} download className="btn btn-primary" style={{ marginTop: '2rem' }}>
+              <Download size={20} />
+              Download Full Resume
+            </a>
           </div>
         </div>
       </div>

@@ -73,9 +73,9 @@ export const projects = [
       "Real-time WebSocket communication for instant order updates and kitchen synchronization.",
       "CI/CD pipelines for automated deployment on Docker and VPS, ensuring reliability and seamless updates."
     ],
-    imageUrl: "/placeholder-project-1.jpg", // Placeholder for project image
-    demoUrl: null,
-    githubUrl: null
+    imageUrl: "/images/projects/weqred.jpg", // Add your project image here
+    demoUrl: "https://your-live-demo-link.com", // ← REPLACE WITH YOUR LIVE DEMO URL
+    githubUrl: "https://github.com/yourusername/weqred" // ← REPLACE WITH YOUR GITHUB REPO URL
   },
   {
     id: 2,
@@ -86,9 +86,9 @@ export const projects = [
       "Efficient state management using GetX for seamless UI updates and optimal performance.",
       "Comprehensive tracking of workforce, production metrics, and inventory management."
     ],
-    imageUrl: "/placeholder-project-2.jpg", // Placeholder for project image
-    demoUrl: null,
-    githubUrl: null
+    imageUrl: "/images/projects/tethys.jpg", // Add your project image here
+    demoUrl: "https://your-live-demo-link.com", // ← REPLACE WITH YOUR LIVE DEMO URL
+    githubUrl: "https://github.com/yourusername/tethys" // ← REPLACE WITH YOUR GITHUB REPO URL
   },
   {
     id: 3,
@@ -99,9 +99,9 @@ export const projects = [
       "Interactive UI animations using Flutter Animate to enhance user engagement and aesthetics.",
       "Hosted on a VPS with SSL integration for secure and smooth performance."
     ],
-    imageUrl: "/placeholder-project-3.jpg", // Placeholder for project image
-    demoUrl: null,
-    githubUrl: null
+    imageUrl: "/images/projects/natural-himalayas.jpg", // Add your project image here
+    demoUrl: "https://your-live-demo-link.com", // ← REPLACE WITH YOUR LIVE DEMO URL
+    githubUrl: "https://github.com/yourusername/natural-himalayas" // ← REPLACE WITH YOUR GITHUB REPO URL
   }
 ];
 

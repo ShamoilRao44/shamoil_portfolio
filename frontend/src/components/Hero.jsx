@@ -47,6 +47,10 @@ const Hero = () => {
               <Mail size={20} />
               Get In Touch
             </a>
+            <a href={personalInfo.resumeUrl} download className="btn btn-outline">
+              <Download size={20} />
+              Download Resume
+            </a>
             <a href="#projects" className="btn btn-outline">
               View Projects
             </a>

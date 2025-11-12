@@ -47,24 +47,14 @@ const Projects = () => {
                 </ul>
 
                 <div className="project-links">
-                  {project.demoUrl && (
-                    <a href={project.demoUrl} target="_blank" rel="noopener noreferrer" className="project-link">
-                      <ExternalLink size={18} />
-                      Live Demo
-                    </a>
-                  )}
-                  {project.githubUrl && (
-                    <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="project-link">
-                      <Github size={18} />
-                      GitHub
-                    </a>
-                  )}
-                  {!project.demoUrl && !project.githubUrl && (
-                    <span className="project-link disabled">
-                      <Wrench size={18} />
-                      In Development
-                    </span>
-                  )}
+                  <a href={project.githubUrl || '#'} target="_blank" rel="noopener noreferrer" className="project-link">
+                    <Github size={18} />
+                    View Code
+                  </a>
+                  <a href={project.demoUrl || '#'} target="_blank" rel="noopener noreferrer" className="project-link">
+                    <ExternalLink size={18} />
+                    Live Demo
+                  </a>
                 </div>
               </div>
             </div>

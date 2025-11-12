@@ -113,7 +113,7 @@ export const education = [
     location: "Indore",
     duration: "Aug 2021 - July 2025",
     cgpa: "7.41",
-    logoUrl: "/placeholder-college-logo.jpg" // Placeholder for college logo
+    logoUrl: "/images/education/aitr-logo.png" // ← ADD COLLEGE LOGO HERE (aitr-logo.png or .jpg)
   },
   {
     id: 2,
@@ -122,7 +122,7 @@ export const education = [
     location: "Nimach",
     duration: "Mar 2018 - July 2020",
     cgpa: "7.3",
-    logoUrl: "/placeholder-school-logo.jpg" // Placeholder for school logo
+    logoUrl: "/images/education/carmel-logo.png" // ← ADD SCHOOL LOGO HERE (carmel-logo.png or .jpg)
   }
 ];
 

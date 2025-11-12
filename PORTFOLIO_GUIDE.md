@@ -31,6 +31,20 @@ A modern, minimalist tech portfolio website built with React, featuring smooth a
 └── App.css                # Global styles & design system
 ```
 
+## 📄 Adding Your Resume PDF
+
+**Location**: `/app/frontend/public/resume.pdf`
+
+Simply add your resume PDF file to the public folder:
+```bash
+# Copy your resume to the public folder
+cp /path/to/your/resume.pdf /app/frontend/public/resume.pdf
+```
+
+The "Download Resume" button appears in:
+- **Hero Section**: Middle button between "Get In Touch" and "View Projects"
+- **About Section**: Below the highlight stats
+
 ## 🖼️ Adding Your Images
 
 ### 1. **Personal Photo** (About Section)
